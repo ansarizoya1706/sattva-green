@@ -1,0 +1,15 @@
+﻿.services { width: 100%; display: flex; flex-direction: column; gap: 2rem; }
+.services-intro { text-align: center; }
+.services-intro h1 { margin: 0 0 0.4rem; font-size: 2.6rem; color: #013660; }
+.services-intro p { margin: 0; font-size: 1.15rem; }
+.services-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.services-cards article { padding: 1.4rem 1.6rem; }
+.services-cards span { font-size: 1.6rem; font-weight: 700; color: #62c508; }
+.services-cards h3 { margin: 0.4rem 0 0.6rem; font-size: 1.2rem; color: #013660; }
+.services-cards ul { margin-top: 0.8rem; }
+.services-cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 1.6rem; border-radius: 0.8rem; background: #013660; color: white; }
+.services-cta a { padding: 0.55rem 1.4rem; border-radius: 2rem; background: #62c508; color: #013660; font-weight: 700; }
+
+@media (max-width: 1024px) {
+  .services-cards { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,11 @@
+.ft { padding: 0; text-align: left; border-top: 0; background: #eef8e8; color: #0d3157; overflow-wrap: anywhere; }
+.ft-cta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 0 5%; padding: 18px 28px; background: white; border-radius: 16px; box-shadow: 0 8px 24px rgba(13, 49, 87, 0.12); transform: translateY(-14px); }
+.ft-cta h3 { margin: 0; }
+.ft-cta a { padding: 10px 24px; border-radius: 30px; background: #2f7d12; color: white; font-weight: 700; text-decoration: none; }
+.ft-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; padding: 12px 5% 20px; }
+.ft-cols img { width: 220px; mix-blend-mode: multiply; }
+.ft h4 { margin: 0 0 4px; color: #2f7d12; }
+.ft p { margin: 0 0 10px; }
+.ft a { color: #0d3157; }
+.ft .ft-cta a { color: white; }
+.ft-bottom { padding: 10px; text-align: center; background: #2f7d12; color: white; }
