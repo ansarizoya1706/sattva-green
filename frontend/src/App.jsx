@@ -4,7 +4,7 @@ import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import Services from "./pages/Services.jsx";
 import Contact from "./pages/Contact.jsx";
-import Footer from "./Footer.jsx";
+import Footer from "./footer.jsx";
 import Splash from "./Splash.jsx";
 
 export default function App() {
