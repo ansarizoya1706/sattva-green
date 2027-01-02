@@ -1,0 +1,35 @@
+@media (max-width: 600px) {
+  html { font-size: 15px; }
+
+  header { flex-direction: column; gap: 0.4rem; padding: 0.6rem 1rem; }
+  header img { height: 3.2rem; }
+  nav { width: 100%; justify-content: space-around; gap: 0; }
+  nav a { font-size: 0.95rem; }
+  main { justify-content: center; gap: 1rem; padding: 1.2rem 1rem; }
+
+  /* Home: picture, heading and button only */
+  .hero { grid-template-columns: 1fr; gap: 1rem; text-align: center; }
+  .hero img { order: -1; }
+  .hero h1 { font-size: 1.8rem; }
+  .hero + .grid { display: none; }
+  .btn { display: block; }
+
+  /* Other pages: shorter and cleaner */
+  .about { gap: 1rem; }
+  .about-top { gap: 0; text-align: center; }
+  .about-top img, .about-facts { display: none; }
+  .about-top h1, .services-intro h1, .contact h1 { font-size: 1.8rem; }
+  .about-bar, .about-tabs { justify-content: center; }
+  .services { gap: 1rem; }
+  .services-cards { gap: 0.8rem; }
+  .services-cards ul, .services-cards span { display: none; }
+  .services-cta { justify-content: center; text-align: center; }
+  .contact { gap: 1rem; }
+  .contact iframe { display: none; }
+  .contact-form { padding: 1rem; }
+  .contact-form input, .contact-form textarea { font-size: 16px; }
+
+  /* Small footer */
+  footer { gap: 0.5rem; padding: 0.8rem 1rem; font-size: 0.8rem; text-align: center; }
+  footer h4, footer > div:first-child { display: none; }
+}
